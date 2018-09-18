@@ -1,1 +1,1 @@
-Welcome to the ThreeJSCourse-Materials wiki!
+To preview HTML files, please use http://htmlpreview.github.io/
